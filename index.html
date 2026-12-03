@@ -70,6 +70,7 @@
     --line-strong: rgba(239, 233, 222, 0.18);
     --accent: #7cc4a6;
     --seg: #4a463f;
+    --seg-alt: #36332e;
     --on-light: #161513;
     --button: #efe9de;
     --button-hover: #fbf7f0;
@@ -159,9 +160,11 @@
     position: absolute; top: 0;
     left: calc((var(--from) - 2015) / 12 * 100%);
     width: calc((var(--to) - var(--from)) / 12 * 100%);
-    padding-right: 2px;
   }
-  .span i { display: block; height: 8px; border-radius: 4px; background: var(--seg); }
+  .span i { display: block; height: 8px; background: var(--seg); }
+  .span:nth-of-type(even) i { background: var(--seg-alt); }
+  .span:first-child i { border-radius: 4px 0 0 4px; }
+  .span.cur i { border-radius: 0 4px 4px 0; }
   .span b {
     display: block; margin-top: 8px; padding-right: 4px;
     font-size: 12px; line-height: 16px; font-weight: 400; color: var(--text-2);
@@ -246,10 +249,10 @@
 
     <div class="timeline" aria-hidden="true">
       <div class="span" style="--from: 2015.37; --to: 2016.67"><i></i><b>Amazon</b></div>
-      <div class="span" style="--from: 2016.67; --to: 2019.67"><i></i><b>Uber</b></div>
+      <div class="span" style="--from: 2016.67; --to: 2020.17"><i></i><b>Uber</b></div>
       <div class="span" style="--from: 2020.17; --to: 2021.58"><i></i><b>CreativeX</b></div>
-      <div class="span" style="--from: 2021.58; --to: 2023.58"><i></i><b>FINN</b></div>
-      <div class="span" style="--from: 2023.75; --to: 2025.08"><i></i><b>Govify</b></div>
+      <div class="span" style="--from: 2021.58; --to: 2023.75"><i></i><b>FINN</b></div>
+      <div class="span" style="--from: 2023.75; --to: 2025.33"><i></i><b>Govify</b></div>
       <div class="span cur" style="--from: 2025.33; --to: 2026.92"><i></i><b>Too Good To Go</b></div>
       <div class="ticks">
         <span style="--y: 2015">2015</span>
